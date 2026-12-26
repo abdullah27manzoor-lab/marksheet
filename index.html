@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marksheet</title>
+</head>
+<body>
+
+    <h1>Student Marksheet</h1>
+
+    <script>
+        var name = prompt("Enter your name");
+        var rollNo = prompt("Enter your Roll Number");
+
+        var English = +prompt("Enter English marks");
+        var Math = +prompt("Enter Math marks");
+        var Computer = +prompt("Enter Computer marks");
+        var Urdu = +prompt("Enter Urdu marks");
+        var Science = +prompt("Enter Science marks");
+
+        var total = English + Math + Computer + Urdu + Science;
+        var percentage = (total / 500) * 100;
+
+        var grade;
+
+        if (percentage >= 80) {
+            grade = "A+";
+        }
+        else if (percentage >= 70) {
+            grade = "A";
+        }
+        else if (percentage >= 60) {
+            grade = "B";
+        }
+        else if (percentage >= 50) {
+            grade = "C";
+        }
+        else {
+            grade = "Fail";
+        }
+
+        document.write("<h2>Result</h2>");
+        document.write("Name: " + name + "<br>");
+        document.write("Roll Number: " + rollNo + "<br>");
+        document.write("Total Marks: " + total + "/500<br>");
+        document.write("Percentage: " + percentage + "%<br>");
+        document.write("Grade: " + grade);
+
+    </script>
+
+</body>
+</html>
